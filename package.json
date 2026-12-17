@@ -1,0 +1,31 @@
+{
+  "name": "technamooz-ai",
+  "version": "2.0.0",
+  "description": "Technamooz AI — technamooz-ai-version2.0.0 — Professional AI chat platform on Cloudflare Workers: web chat + Telegram bot + admin panel. Providers: Workers AI, OpenRouter, OrcaRouter, OneRouter, Gemini, Groq, Cerebras, SambaNova, Hugging Face, GitHub Models, Mistral, NVIDIA NIM, Cohere. Author: Amir Parsa (امیر پارسا).",
+  "author": "Amir Parsa (امیر پارسا)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "setup": "node scripts/install-cloudflare.mjs",
+    "install:cloudflare": "node scripts/install-cloudflare.mjs",
+    "check": "node scripts/check-syntax.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:sse": "node scripts/test-sse-parser.mjs",
+    "diagnose": "node scripts/diagnose.mjs",
+    "assets": "node scripts/generate-assets.mjs",
+    "migrate": "node scripts/migrate.mjs",
+    "webhook": "node scripts/webhook.mjs",
+    "predeploy": "npm run check && npm test",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "wrangler": "^4.175.0"
+  }
+}
