@@ -28,13 +28,13 @@ binding = "AI"
 # ── KV: cache, rate limits, sessions, short-lived tokens ──
 [[kv_namespaces]]
 binding = "KV"
-id = "YOUR_KV_NAMESPACE_ID"
+id = "b3afc8ef491848188e66107bdf8c93d8"
 
 # ── D1: structured data (users, conversations, memory, …) ──
 [[d1_databases]]
 binding = "DB"
 database_name = "technamooz_ai"
-database_id = "YOUR_D1_DATABASE_ID"
+database_id = "1d0d7f83-0e5f-47e7-afed-0790893d0661"
 
 # ── Optional custom domain ──
 # routes = [
